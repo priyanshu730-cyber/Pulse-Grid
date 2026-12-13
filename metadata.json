@@ -1,0 +1,6 @@
+{
+  "name": "PULSEGRID",
+  "description": "Institutional Indian stock market analytics SaaS terminal with Live Market Flow visualization, automated scanners, order block detection, liquidity analysis, derivatives intelligence, and personal trading tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
